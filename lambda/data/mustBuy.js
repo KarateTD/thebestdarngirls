@@ -86,19 +86,6 @@ module.exports = mustBuy;
 
   {
     "option": "1",
-    "mtitle": "Forgotten Island",
-    "review": "Forgotten Island was an Early Screening review for Premium Access members only.  The review and rating have been moved to the Library for U.S., Great Britain, and Canadian users only.  If you live in these locations and want access to the review and the rating say, 'I want to buy Premium Access.' If you have Premium Access, say 'Library.'",
-    "asin": {
-      "re": "B0HFSQ3M51"
-    },
-    "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/forgottenisland.jpg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/forgottenisland.jpg"
-    }
-  }
-
-  {
-    "option": "1",
     "mtitle": "Verity",
     "review": "Verity was an Early Screening review for Premium Access members only.  The review and rating have been moved to the Library for U.S., Great Britain, and Canadian users only.  If you live in these locations and want access to the review and the rating say, 'I want to buy Premium Access.' If you have Premium Access, say 'Library.'",
     "asin": {
