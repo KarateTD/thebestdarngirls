@@ -1,6 +1,54 @@
 var mustBuy = [
   {
     "option": "1",
+    "mtitle": "Spider-Man: Brand New Day",
+    "review": "Spider-Man: Brand New Day was an Early Screening review for Premium Access members only.  The review and rating have been moved to the Library for U.S., Great Britain, and Canadian users only.  If you live in these locations and want access to the review and the rating say, 'I want to buy Premium Access.' If you have Premium Access, say 'Library.'",
+    "asin": {
+      "re": "B0H8TPL64C"
+    },
+    "image": {
+      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/spidermanbrandnewday.jpg",
+      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/spidermanbrandnewday.jpg"
+    }
+  },
+  {
+    "option": "2",
+    "mtitle": "By Any Means",
+    "review": "Special Agent Wayne Strider moved to Mississippi with his wife, Allison, to join the FBI. Sadly, they haven't given him a case. Wayne walks to his boss's office to ask for more work, but Special Agent Roy says no. Wayne leaves in frustration and returns home to Allison. They travel to Vernon Dahmer's house the next afternoon. He offers to pay the poll tax for anyone who can't afford it. Afterward, Wayne and Allison sit with Vernon and his wife, Ellie, and notice that they ignore calls. The KKK have been threatening the Dahmers, and they sleep in shifts to look over their children.<br/><br/>Wayne and Allison awaken to horrific news. The KKK firebombed Vernon's home and killed him. Roy and Special Agent Everett Rhodes call Wayne into their office. They hand Wayne a briefcase. They want him to drive to a hotel and give it to an operative named Gregory Scrapa. They tell Wayne that he will be Gregory's handler. Wayne jumps at a chance to prove he can handle a case. However, although effective, he won't like Gregory's interrogation methods. Can they find common ground and uncover who murdered Vernon?<br/><br/>This historical thriller uses Southern racial tension to engage the viewers while amplifying their fears during tense situations. The opening scene grabs your attention as Gregory tortures a man to get information about 3 missing college students. You aren't sure who Gregory is, but you know he is not law enforcement. Then, you learn about Wayne. He grew up in Mississippi and returned after working in Chicago. He believes in justice and equality for all. You will wonder whether Gregory will gain a sense of morality or if Wayne will bend to dark influences. During this, you see the heartbreaking reality of the evil around them as people die for doing the right thing. The audience will hold their breath, will laugh out loud, and will feel genuine fear. The movie has the hair, makeup, music, and technology of the 1960s. The vanity department researched the period extensively. It may not win awards, but it keeps the audience in the moment. This movie is worth the price of admission and your time.<br/><br/>4.5 out of 5 stars.",
+    "asin": {
+      "re": "B0HH4BB658"
+    },
+    "image": {
+      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/byanymeans.jpeg",
+      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/byanymeans.jpeg"
+    }
+  },
+  {
+    "option": "3",
+    "mtitle": "Verity",
+    "review": "Verity was an Early Screening review for Premium Access members only.  The review and rating have been moved to the Library for U.S., Great Britain, and Canadian users only.  If you live in these locations and want access to the review and the rating say, 'I want to buy Premium Access.' If you have Premium Access, say 'Library.'",
+    "asin": {
+      "re": "B0HK2H44NF"
+    },
+    "image": {
+      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/verity.jpg",
+      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/verity.jpg"
+    }
+  },
+  {
+    "option": "4",
+    "mtitle": "The Weight",
+    "review": "After leaving church with his daughter, Penny, Murphy finds an eviction notice on his door. He finds a rental ad in the paper and takes his daughter to the neighborhood. He knocks on the door, but no one answers. So he goes to the alleyway to see if there is a side entrance. Three men see them and question Murphy. Two men accost him while the third attempts to talk to Penny. Fearing for Penny's safety, Murphy fights until one man pulls out a badge. The police arrest Murphy and put his daughter in a group home.<br/><br/>After months in jail, Murphy gets a job at a labor camp. For every two days they work, inmates get one day off their sentence. Warden Clancy notes Murphy's intelligence. Clancy calls Murphy to come to his home after Murphy engineered a way to remove a large boulder without dynamite. Clancy discovers that Murphy will lose Penny in a month. No matter how hard Murphy works, he will not be out in time. So, the state will put Penny up for adoption. Clancy offers to release Murphy early. He has a job for Murphy, and he wants Murphy in charge. It will take 4 men to complete it. Murphy chooses fellow inmates Singh, Rankin, and Olson.<br/><br/>They ride to the Black Hawk Gold Mine and meet Taggert. He runs security. However, someone robbed several mines in the area because Franklin D. Roosevelt will shut them down. And the government will declare them and their gold government property. Taggert wants to steal the gold before anyone else can. He wants them to load the gold and walk for four days through the woods. Taggert doesn't trust the inmates, so two of his crew, Amis and Letender, will join them. They gather the gold and start. Along the way, Murphy hears dogs barking and believes someone is following them. He finds Anna, a servant girl, hiding behind a tree. Letender wants to send her back to the camp, but she refuses. They agree to let her join. Will Murphy make it through the woods and see Penny again?<br/><br/>This historical drama uses on-location scenes and natural lighting to immerse the audience in the danger. The travelers fight the elements, looters, and each other throughout their journey. You feel like a fly in the woods through their travels. The opening scene is one lone dirt road with the animals noisily in the background. Then, Murphy's truck barrels down the road, and he plays with Penny. Viewers see the undying love he has with his little girl, and how much she adores her father. This pulls you into the story, and the plot moves forward from there. Then, you meet Murphy's future crew. Each has a grievance with the system and could use the money. This dynamic keeps you holding on to the plot. The conclusion is predictable for the journey but not the aftermath. This film is a historical Wizard of Oz with more violence, and it's worth the watch.<br/><br/>4.5 out of 5 stars.",
+    "asin": {
+      "re": "B0HNZBQTJT"
+    },
+    "image": {
+      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/theweight.jpg",
+      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/theweight.jpg"
+    }
+  },
+  {
+    "option": "5",
     "mtitle": "Forgotten Island",
     "review": "Forgotten Island was an Early Screening review for Premium Access members only.  The review and rating have been moved to the Library for U.S., Great Britain, and Canadian users only.  If you live in these locations and want access to the review and the rating say, 'I want to buy Premium Access.' If you have Premium Access, say 'Library.'",
     "asin": {
@@ -9,54 +57,6 @@ var mustBuy = [
     "image": {
       "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/forgottenisland.jpg",
       "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/forgottenisland.jpg"
-    }
-  },
-  {
-    "option": "2",
-    "mtitle": "The Dog Stars",
-    "review": "It's been years since a mysterious illness wiped out most of human civilization. Hig and Bangley defend their property and food by taking watch duties from a tower. Hig dreams of more, but Bangley wishes Hig could see how much they have. Hig flies over to a Mennonite community with his beloved dog Jasper and offers to fix things. Hig fixes their power, and they trade him food for his skills. Hig leaves and settles in with Bangley until a few teens trespass on their property. Bangley kills them, upsetting Hig. Hig takes some alone time on his plane and hears a signal from Grand Junction. It's faint, but it gives Hig newfound faith. Hig returns to the property while Bangley takes watch. Several thieves attack and approach the perimeter. Hig fights on the ground while Jasper bites them. The trespassers killed Jasper. Hig wants to return to Grand Junction and see if their is a better life there. Bangley warns him that staying put is best, but bids him adieu. Will Hig find peace or will Bangley's fears become reality?<br/><br/>Don't let the commercials fool you, this film isn't a horror movie. It is a survivalist thriller with a subtle message about gratefulness. The film lags a bit as Hig goes on his mission but picks up with a shot. The beautiful landscape cinematography breaks apart the dystopian life the main characters live. The director let the script be quiet so you can appreciate everything around them. The action didn't disappoint. It was bloody, gory, and cringy. It was the perfect juxtaposition to the scenery. The ending seems anticlimactic, but it's perfect. Everyone gets what they need, even if it's not what they wanted.<br/><br/>4.5 out of 5 stars.",
-    "asin": {
-      "re": "B0HP9X7PGQ"
-    },
-    "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/thedogstars.jpeg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/thedogstars.jpeg"
-    }
-  },
-  {
-    "option": "3",
-    "mtitle": "Coyote vs. Acme",
-    "review": "Wile E. Coyote spends another day trying to catch the Road Runner and fails. He dwells in his cave as he hears a commercial playing in the background. It's for Avery, Jones, and Maltese Law Firm. They help clients sue for cartoon injuries. Wile gathers his ACME products and runs to their office. Wile meets Kevin Avery's niece, intern Paige, who takes down his information for Kevin. Kevin's game plan is to collect the evidence, file the suit, and settle. Paige believes they should do more for Wile. During their conversation, Wile grabs the rest of the products and throws them into the box. Witch Hazel lists all the products in the suit. Soon, the lawsuit makes the news as the biggest lawsuit against the ACME Corporation.<br/><br/>ACME's head lawyer Buddy Crane sees the lawsuit and laughs. Before the meeting, Buddy's boss, Foghorn Leghorn, travels to headquarters. Buddy assures Foghorn that he will have the papers signed by lunch. Wile and Kevin meet with Buddy and his team. They offer Wile $500,000. Kevin is happy to sign the contract, but Wile rips it to shreds. He wants to go to court. Paige is ecstatic, but Sal Maltese and Dottie Jones worry. The lawsuit could bankrupt their practice. So even if they win, they could lose everything. Can Kevin take down ACME and keep his practice?<br/><br/>This live-action comedy combines nostalgia and legal drama. The animators carefully wove the animated world into the human world, similar to Who Framed Roger Rabbit. It's comical to watch Foghorn run a conglomerate and see Senator Porky presiding over a case. While this film has slapstick comedy and hijinks, it has a beautiful message with heart. It's the message that writers have used Wile E. Coyote and Road Runner to convey for years. The director added the 2-D version of the animation for storytelling, but it will strike a chord with original fans. And the backing track includes the classic 'Beep Beep.' While the movie may not attract new fans, it's funny, charming, and thought-provoking.<br/><br/>4 out of 5 stars.",
-    "asin": {
-      "re": "B0HJJMLJ5R"
-    },
-    "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/coyotevsacme.jpeg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/coyotevsacme.jpeg"
-    }
-  },
-  {
-    "option": "4",
-    "mtitle": "Practical Magic 2",
-    "review": "Sally thought the curse was broken until Gary died. At his grave, she cast a spell to make Antonia and Kylie forget their magical gifts. Gilly begged her not to, but Sally asked her to keep it a secret, and Gilly agreed. Today, Antonia is kind, responsible, and studying to be a neurosurgeon. Kylie is impulsive, loving, and an art student, and she has more in common with her aunt than her mom. Sally closed her store and became a librarian. Aunt Jet follows a raven to the library, hears a book call to her, and takes it home after it burns her hands. She reads that it can break the curse, but the pages are stuck together, so she leaves it for Franny with a note.<br/><br/>Before Antonia and Kylie arrive, Gilly hears the death beetle. Jet admits she's heard it for a week and says today will be her last day on earth. As the elder women laugh, Jet dies.<br/><br/>The wake becomes too much for Kylie, and she runs upstairs to find Gilly crying. They embrace. Kylie sees the raven book, walks to it, and touches it. It burns her, and she drops it immediately. Then, everyone gets a surprise. Kylie's boyfriend, Gideon, came to town to support her. Sally quietly panics inside while greeting him. Afterward, Kylie and Gideon spend time together, and she confesses her love for him.<br/><br/>Kylie wakes up with a horrible feeling in her chest. She runs to the courtyard and sees an ambulance taking Gideon away. A car struck him while he shopped for flowers. He falls into a coma, and Kylie runs to her mother for answers. Sadly, Gideon will perish like all the other men who loved an Owens woman. Kylie runs to Jet's room, finds the book, and flips through the pages. Kylie has a vision that directs her to London. There, she can find a way to unstick the pages and lift the curse.<br/><br/>Sally can't contact Kylie. Soon Franny realizes the raven book is missing. It contains dark magic. And in the hands of an untrained witch, the book could possess her. Franny gives them the name of a London seer, Ian, who can help them. She demands they leave now. Sally is furious that Gilly forced her to tell the truth. However, they must work together to save Kylie.<br/><br/>Based on 'The Book of Magic' by Alice Hoffman, this fantasy film depends on witchcraft and sisterhood to drive your imagination and emotions. The writers kept the original lure of the first film while answering a few questions. The sets felt practical and believable, even outside Massachusetts. Even though Kylie goes to London, she doesn't venture into the bustling city. Instead, she travels the countryside, which feels otherworldly. The special effects are mechanical and visual. When Sally is angry, the cabinet doors open and explode. As Kylie learns about her gifts, the smoke travels through her fingers. The visuals are small but powerful. The larger effect at the end is campy but fits within the scene. The costumes are bohemian chic for the wild Owens women, and respectable for the others. However, the elder Owens women adorn clothing closely related to witchcraft. Viewers should see the first film to understand the Owens' bond, their quick wit, and continuous discomfort. This film is too long, with unnecessary train rides and bar visits. While it's not as good as the first, it is an extremely close second.<br/><br/>4 out of 5 stars.",
-    "asin": {
-      "re": "B0HFRRRXXV"
-    },
-    "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/practicalmagic2.jpg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/practicalmagic2.jpg"
-    }
-  },
-  {
-    "option": "5",
-    "mtitle": "The Odyssey",
-    "review": "Penelope, the Queen of Ithaca, sits behind a wall of lattice, creating a burial shroud for her father as suitors wait for her to choose a new husband. It's been 20 years since her husband, Odysseus, left on a mission to Troy. Penelope still waits for him. Their son, Telemachus, learns combat fighting under the tutelage of Eumaeus. Eumaeus learned from Odysseus and now basks in the honor of teaching the king's son.<br/><br/>Telemachus enters his mother's room and pleads with her to let him take the throne since he will come of age soon. She fears the suitors will kill him and take it, especially Antinous. He and his confidant, Polybus, want to start a battle inside Penelope's home. They can use the battle to kill Telemachus and take the throne. So Penelope will wait for Odysseus and create her shroud while honoring Zeus's law. Telemachus asks for a ship to find his father, but Penelope says no. He defies her orders and goes on a quest to find Odysseus. He will hear stories about a warrior he never knew, but will he ever find him before his mother is forced to remarry?<br/><br/>Based on Homer's poem, this film was masterfully written, directed, and edited. The director's choice to use natural lighting and location shooting helps the audience lose themselves in the mythology. Some scenes will stand out in your mind because of how they were shot. When Antinous enters Penelope's quarters, he tries to manipulate her. The director framed it behind her unfinished shroud. Penelope's face was visible while Antinous remained hidden amongst the thread. Also, the battle on Aeaea is eye candy. The costumes, hair, makeup, and special effects never distract from the story. They amplify it. This film is nearly three hours long, but it never feels like it. Viewers should enjoy this movie on the largest possible screen with the best possible surround sound.<br/><br/>5 out of 5 stars.",
-    "asin": {
-      "re": "B0HJBMRJS1"
-    },
-    "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/theodyssey.jpeg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/theodyssey.jpeg"
     }
   }
 ];
@@ -81,19 +81,6 @@ module.exports = mustBuy;
     "image": {
       "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/howtomakeakilling.jpg",
       "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/howtomakeakilling.jpg"
-    }
-  }
-
-  {
-    "option": "1",
-    "mtitle": "Verity",
-    "review": "Verity was an Early Screening review for Premium Access members only.  The review and rating have been moved to the Library for U.S., Great Britain, and Canadian users only.  If you live in these locations and want access to the review and the rating say, 'I want to buy Premium Access.' If you have Premium Access, say 'Library.'",
-    "asin": {
-      "re": "B0HK2H44NF"
-    },
-    "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/verity.jpg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/verity.jpg"
     }
   }
 
@@ -123,19 +110,6 @@ module.exports = mustBuy;
     }
   }
 
-   {
-    "option": "1",
-    "mtitle": "Spider-Man: Brand New Day",
-    "review": "Spider-Man: Brand New Day was an Early Screening review for Premium Access members only.  The review and rating have been moved to the Library for U.S., Great Britain, and Canadian users only.  If you live in these locations and want access to the review and the rating say, 'I want to buy Premium Access.' If you have Premium Access, say 'Library.'",
-    "asin": {
-      "re": "B0H8TPL64C"
-    },
-    "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/spidermanbrandnewday.jpg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/spidermanbrandnewday.jpg"
-    }
-  }
-
   {
     "option": "1",
     "mtitle": "The Dog Stars",
@@ -149,19 +123,6 @@ module.exports = mustBuy;
     }
   }
 
-  {
-"option": "2", 
-"mtitle": "By Any Means",
-"review": "Special Agent Wayne Strider moved to Mississippi with his wife, Allison, to join the FBI. Sadly, they haven't given him a case. Wayne walks to his boss's office to ask for more work, but Special Agent Roy says no. Wayne leaves in frustration and returns home to Allison. They travel to Vernon Dahmer's house the next afternoon. He offers to pay the poll tax for anyone who can't afford it. Afterward, Wayne and Allison sit with Vernon and his wife, Ellie, and notice that they ignore calls. The KKK have been threatening the Dahmers, and they sleep in shifts to look over their children.<br/><br/>Wayne and Allison awaken to horrific news. The KKK firebombed Vernon's home and killed him. Roy and Special Agent Everett Rhodes call Wayne into their office. They hand Wayne a briefcase. They want him to drive to a hotel and give it to an operative named Gregory Scrapa. They tell Wayne that he will be Gregory's handler. Wayne jumps at a chance to prove he can handle a case. However, although effective, he won't like Gregory's interrogation methods. Can they find common ground and uncover who murdered Vernon?<br/><br/>This historical thriller uses Southern racial tension to engage the viewers while amplifying their fears during tense situations. The opening scene grabs your attention as Gregory tortures a man to get information about 3 missing college students. You aren't sure who Gregory is, but you know he is not law enforcement. Then, you learn about Wayne. He grew up in Mississippi and returned after working in Chicago. He believes in justice and equality for all. You will wonder whether Gregory will gain a sense of morality or if Wayne will bend to dark influences. During this, you see the heartbreaking reality of the evil around them as people die for doing the right thing. The audience will hold their breath, will laugh out loud, and will feel genuine fear. The movie has the hair, makeup, music, and technology of the 1960s. The vanity department researched the period extensively. It may not win awards, but it keeps the audience in the moment. This movie is worth the price of admission and your time.<br/><br/>4.5 out of 5 stars.",
-"asin": {
-      "re": "B0HH4BB658"
-    },
-"image": {
-  "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/byanymeans.jpeg",
-  "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/byanymeans.jpeg"
-}
-}
-
 {
 "option": "3", 
 "mtitle": "Onslaught",
@@ -174,19 +135,6 @@ module.exports = mustBuy;
   "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/onslaught.jpeg"
 }
 }
-
-   {
-    "option": "1",
-    "mtitle": "The Weight",
-    "review": "After leaving church with his daughter, Penny, Murphy finds an eviction notice on his door. He finds a rental ad in the paper and takes his daughter to the neighborhood. He knocks on the door, but no one answers. So he goes to the alleyway to see if there is a side entrance. Three men see them and question Murphy. Two men accost him while the third attempts to talk to Penny. Fearing for Penny's safety, Murphy fights until one man pulls out a badge. The police arrest Murphy and put his daughter in a group home.<br/><br/>After months in jail, Murphy gets a job at a labor camp. For every two days they work, inmates get one day off their sentence. Warden Clancy notes Murphy's intelligence. Clancy calls Murphy to come to his home after Murphy engineered a way to remove a large boulder without dynamite. Clancy discovers that Murphy will lose Penny in a month. No matter how hard Murphy works, he will not be out in time. So, the state will put Penny up for adoption. Clancy offers to release Murphy early. He has a job for Murphy, and he wants Murphy in charge. It will take 4 men to complete it. Murphy chooses fellow inmates Singh, Rankin, and Olson.<br/><br/>They ride to the Black Hawk Gold Mine and meet Taggert. He runs security. However, someone robbed several mines in the area because Franklin D. Roosevelt will shut them down. And the government will declare them and their gold government property. Taggert wants to steal the gold before anyone else can. He wants them to load the gold and walk for four days through the woods. Taggert doesn't trust the inmates, so two of his crew, Amis and Letender, will join them. They gather the gold and start. Along the way, Murphy hears dogs barking and believes someone is following them. He finds Anna, a servant girl, hiding behind a tree. Letender wants to send her back to the camp, but she refuses. They agree to let her join. Will Murphy make it through the woods and see Penny again?<br/><br/>This historical drama uses on-location scenes and natural lighting to immerse the audience in the danger. The travelers fight the elements, looters, and each other throughout their journey. You feel like a fly in the woods through their travels. The opening scene is one lone dirt road with the animals noisily in the background. Then, Murphy's truck barrels down the road, and he plays with Penny. Viewers see the undying love he has with his little girl, and how much she adores her father. This pulls you into the story, and the plot moves forward from there. Then, you meet Murphy's future crew. Each has a grievance with the system and could use the money. This dynamic keeps you holding on to the plot. The conclusion is predictable for the journey but not the aftermath. This film is a historical Wizard of Oz with more violence, and it's worth the watch.<br/><br/>4.5 out of 5 stars.",
-    "asin": {
-      "re": "B0HNZBQTJT"
-    },
-    "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/theweight.jpg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/theweight.jpg"
-    }
-  }
 
   {
 "option": "1",
