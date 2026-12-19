@@ -1,47 +1,47 @@
 var madeForTV = [
   {
     "option": "1",
-    "mtitle": "One Last Shot",
-    "review": "Joy cooks breakfast for her son, Chaz, and his friends before school. Chaz ponders whether his dad, Royce, will attend his game. There will be scouts there, and it could determine his future. Joy calls Royce, but he brushes her off. He's away at work and plans to watch the highlights. Chaz is disappointed but not surprised.<br/><br/>During the game, a player bumps into Chaz hard. He falls, and his head ricochets off the court. Chaz gets up, misses the free throw, and passes out. The EMTs rush Chaz to the hospital, and doctors want to keep him overnight for scans. Joy nervously waits and calls Royce. However, Royce hangs up before she can explain. Joy sits with her friend, Toni, while the doctor explains troubling news. They found a mass on Chaz's brain. When Royce arrives at the hospital, the doctor has the results. It is an aggressive cancer. Chaz has less than two years. Royce insists they add Chaz to a drug trial while Joy cries. She decides not to tell Chaz that his tumor is terminal. Royce pleads to return home and get one last shot to be a dad. Joy agrees but is wary of his intentions. Will this shot heal this family?<br/><br/>This film is a tear-jerker, and the actors pull you in. The film starts slow so you can understand the fractured dynamic between Royce and his family. The plot doesn't show Chaz's earlier symptoms. It only mentions them after the diagnosis. The plot carefully deals with grief, illness, and addiction. You will feel a connection to each character on screen. And Toni and Joy's pastor add words of wisdom, compassion, and forgiveness. They are her emotional anchors throughout the story. This movie is moving, but it could trigger some viewers.<br/><br/>4.5 out of 5 stars.",
+    "mtitle": "Love On the Vineyard",
+    "review": "Real estate developer Jordan gets emotional during a presentation. Her client wants to buy a vineyard that means so much to her family. The buyer, Harrison Sinclair, won't maintain the vineyard's historical importance to the community. They will gut and change it. Jordan rushes to her hometown to devise a way to save it. Jordan arrives at the vineyard with her daughter, Gabbie. She sees a familiar face on the dock. Her ex-boyfriend, Eric, greets her with a smile. Soon all her old feelings return.<br/><br/>At the vineyard, Jordan meets Vanessa, Director of Operations. She slyly tells Vanessa she's Eric's wife and the mother of their child, Eric Jr. But she doesn't tell Jordan they are separated. She and Eric know own the property. Soon, Jordan's blood sugar drops and she faints. She wakes in a hospital room with her family surrounding her. Her mother, Shirley, warns her to stay away from Eric. He almost killed Jordan when they were teens. However, Shirley doesn't know the whole story. Will these lovers rekindle their romance, or will the past tear them apart?<br/><br/>While the film's concept is strong, the love story is overly dramatic. The battles between Jordan and Shirley will resonate with viewers. Shirley appears overbearing and controlling. However, she loves out of fear. She holds on so tight that she pushes Jordan away. Jordan needs to learn to stand up for herself. She is a strong businesswoman, but crumbles after Shirley gives a stern look. Also, Eric Jr. scenes are unnecessary time fillers. While this film is perfect for Lifetime, it still feels too long.<br/><br/>3 out of 5 stars.",
     "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/onelastshot.jpg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/onelastshot.jpg"
+      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/loveonthevineyard.jpg",
+      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/loveonthevineyard.jpg"
     }
   },
   {
     "option": "2",
-    "mtitle": "The Other Mother's Child",
-    "review": "Katrina meets her soon-to-be ex-husband, Detective Travis, in the park with their son, Jake. Jake warmly greets his father while complaining that his new skeleton hoodie is too big. Travis jokes with Jake and asks him to play while he speaks to Katrina privately. As Jake plays on the playground, Travis tells Katrina to think about what she's doing. She won't fall for his threats anymore. She will divorce him and leave with their son. She is not afraid of him anymore.<br/><br/>Nurse Andi drops her son, Levi, off at school. He greets his friend, Jake, while Andi speaks to Katrina. Katrina worries that Jake will miss his friends after they move. Andi assures them they can connect in chat rooms while they play video games. This time is difficult for Andi because her husband was killed by a hit-and-run driver years ago. The police never caught the driver.<br/><br/>During recess, Levi gives Jake a card. But Jake doesn't have a card to trade. So he gives Levi his hoodie. Levi zips the hoodie to cover his face and walks home alone. He sees someone following him in a black car and starts to run. The driver jumps out, kidnaps him, and drives away. When the kidnapper calls him Jake, Levi unzips his hoodie and exposes his face. The kidnapper is livid. He calls his accomplice and warns him. Travis tells him to keep Levi but changes the plan.<br/><br/>Andi tracks Levi on her phone. When he doesn't move, she worries. She panics and calls 911. Before the police show up, she gets a call from the kidnapper. He will release her son if she kills Katrina. He will kill Levi if she doesn't kill Katrina or if she warns the police. Andi is trapped in his web. Can she save her son by killing the other mother?<br/><br/>This film is cunning and intelligent. It starts with the death of Andi's husband. Now, the audience has an insight that Andi doesn't. However, don't be fooled. The writer is still keeping a twist from you. As the suspense rises, you wonder if Andi can kill Katrina for her son. But viewers can't forget the subplot. Detective Ella Cruz scans evidence for AI processing. Now he has three women to fear. It doesn't take long for Travis to become desperate. That desperation amps up the suspense and makes it a thriller. This film is old-school Lifetime with twists, turns, and treachery.<br/><br/>4.5 out of 5 stars.",
+    "mtitle": "Our Holiday Playbook",
+    "review": "Years ago, Lexi's father, Alan, and his brother, Jack, created a holiday tournament called the Bell Bowl. They have a rulebook that both families must follow. During practice, Alan's son, Michael, falls and twists his ankle. Michael has to meet the new coach to turn over the key, but he needs to see a doctor. He gives the key to Lexi. Lexi walks to the home, and Eddie, wearing headphones, shovels snow in her face. She loses the key in the snow while calling football stupid. She doesn't know that Eddie is the new coach.<br/><br/>Eddie spends time with his brother, Marcus, his nephew, Theo, and his mother, Claire. Every year, the brothers compete in a baking contest. Competitive Eddie has never won. He sees Lexi at the market and strikes up a conversation. He invites Lexi to his home and discovers that she can bake. Eddie gets an idea. He can help her with the bake-off, and, in turn, he will replace Michael on the team. Lexi says it won't work because the rules state that the players must be family or significant others. Then she realizes that 'significant others' isn't defined. So, she asks Eddie to pretend to be her boyfriend. They will help the other win the family competitions. But will they win each other's hearts too?<br/><br/>This family competition film is funny and exciting. While both families join in, Lexi's family is more rigid. The plot attracts football fans and romance lovers alike. However, the obvious product placements distract from the holiday cozy theme. This film has bright colors, festive lights, and winter activities. But it becomes a huge ad. The film follows the rom-com clichés, but it's enjoyable. And the romance between Eddie and Lexi feels real. While this film isn't perfect, it's a good watch with cocoa and cookies.<br/><br/>3.5 out of 5 stars.",
     "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/theothermotherschild.jpg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/theothermotherschild.jpg"
+      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/ourholidayplaybook.jpeg",
+      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/ourholidayplaybook.jpeg"
     }
   },
   {
     "option": "3",
-    "mtitle": "My Christmas Cowboy",
-    "review": "Meg creates a script for her and her crush, Billy, for their newscasting audition. She nervously approaches the set and sits next to him. She tells him to follow the script no matter what. As they count down, Meg gets a phone call about her mom. She goes blank and rushes off the set, knocking down props. She's embarrassed and never returns. Billy continues with the audition.<br/><br/>Today, Billy sits with network executives while they watch his latest blunder. He made a spectacle out of himself, and they are done with him. They fire him, but his manager, Chelsea, asks them to put him on hiatus while he cleans up his image. Billy calls his sister, Allison, for assurance. She invites him to their new home in Fern, Texas. So, Billy flies to Fern and meets Allison and her son, Graham. The guest room isn't ready, but Graham is happy to have his uncle bunk with him. He can't wait to take Billy to Rising Saddles Ranch. It helped Graham build his confidence.<br/><br/>Meg is a producer in Fern, Texas. Their viewership is small but loyal. Meg convenes in a bar and sees a news report about Billy. Meg fills her shot glass for a toast and turns to see Billy standing behind her. She freezes in place as a ghost from her past says hello. He had no idea Meg would be there. Meg greets him and leaves. She doesn't plan on seeing him again after he betrayed her 20 years ago.<br/><br/>Billy blows his tire on the way to the ranch. Meg sees him and can't believe it. Her family has owned and operated this ranch for years. Over the years, they started the therapy program and Reindeer Roundup for charity. Meg's father, Marshall, is a proud cowboy and depends on his daughter to keep their traditions alive. She laughs at Billy's vehicle choice when someone informs her about a story. Meg doesn't have a cameraman, so Billy volunteers. Days later, Marshall gets injured when animals break free. With Marshall out of commission, Meg doesn't know how she can host the Reindeer Roundup alone. Billy offers to become a cowboy and help. Can they save the Roundup while mending fences?<br/><br/>This holiday romantic comedy lacks a warm, cozy holiday feel, but it's still comical. The plot relies on a fish-out-of-water scenario to provide humor. The story opens differently because the audience sees the mishap that drove a wedge between Meg and Billy. The writers didn't give an 11th-hour reveal. However, one twist at the end answers all your questions and adds a sweet spin. While this movie has laughs, it won't retain your attention. And it is slow and whiny. Viewers should keep this film as background noise for the holidays.<br/><br/>2.5 out of 5 stars.",
+    "mtitle": "Christmas en Pointe",
+    "review": "Mary pulls her sister, Clarissa, aside. She tells Clarissa to stop giving free lessons. They risk losing their ballet studio if they can't raise funds quickly. Their mother started the Annual Nutcracker performance 20 years ago, and Clarissa can't bear the thought of losing it. Mary explains they need someone famous to endorse the studio. Then she side-eyes the TV. Senator Zach is on the screen, and Clarissa says no. They were in love, but she broke off their engagement after she refused to leave town. She broke his heart, and now she fears he's harboring resentment. However, someone already called him. He's happy to help and spend time with her again. But can he forgive the past and save her studio?<br/><br/>This film has little holiday spirit outside of the performance. The love story isn't convincing, and the plot drags. When the outcome is predictable, the film should be funny, suspenseful, or charming. It's none of the above. And it takes too long to get to the point. The risk feels one-sided, not mutual. That's rom-coms' driving force. This film is background noise, not a holiday staple.<br/><br/>2.5 out of 5 stars.",
     "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/mychristmascowboy.jpeg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/mychristmascowboy.jpeg"
+      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/christmasenpointe.jpeg",
+      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/christmasenpointe.jpeg"
     }
   },
   {
     "option": "4",
-    "mtitle": "A Royal Stables Christmas",
-    "review": "Ella's horse, Mallory's Guard, stalls at the high jump again. The doctors and trainers say Mallory's Guard is healthy, but Princess Ella thinks something is troubling her. Ella wants to send her horse to an equine facility. Ella's sister, Princess Rose, prays that Ella will take the horse someplace warm and fun. However, Ella's mother, Duchess Jane, wants Ella to attend a therapy center with lots of eligible bachelors. Ella runs to her grandmother, Kristella, for guidance. Kristella remembers a stable Ella loved as a kid in Connecticut. She can escape Jane's grip and her royal duties. Ella hugs her grandmother and heads to the United States.<br/><br/>Ella arrives at the therapy center, and Theo greets her. She assumes he's a ranch hand but soon discovers he's the head horseman and trainer. Ella apologizes and starts working with her horse. Ella calls her sister to update her on Mallory's Guard training session. However, Rose only desires to talk about Theo. She can see Ella blush each time she mentions his name. She wants Ella to throw caution to the wind and live out a rom-com. Ella refuses, putting Mallory's Guard first. As she spends more time with Theo, Ella starts to question her way of life and its hardened rules. Will she put them aside for true love?<br/><br/>This holiday romance has a twist the audience doesn't see coming. The film has the perfect amount of Christmas decor and winter snowfall to put you in the spirit. The property offers a vast winter wonderland landscape, but the home is relaxed and inviting. Rose is a fun character because she highlights the film's clichés. The chemistry between the leads wasn't convincing. However, it wasn't as distracting as the green-screen scenes. Even for a low-budget film, it's too obvious. It's their growth that will keep viewers watching. And that final twist is the greatest payoff. This movie isn't the best of the holiday season, but it's entertaining.<br/><br/>3 out of 5 stars.",
+    "mtitle": "Mistletoe and Mimosas",
+    "review": "Claire inherits her uncle's bar, Tipsy Reindeer, after he passes away. Claire hasn't been their for years. When she arrives, Jenna informs Claire the bar isn't doing well since a new competitor, Algorithm, moved in next door. Claire walks to Algorithm and asks for the manager, Zach. Zach flirts with Claire, but she's not interested. She calls Zach shameful for moving a bar next to Lou's. Zach doesn't think Claire should blame him. If the customers choose Algorithm over the Tipsy Reindeer, then that's their decision.<br/><br/>She goes to the bank for help, but they won't extend the loan because a hotel chain has shown interest in the property. She has until Christmas to pay their bills and get the bar running again. However, Algorithm is part of a national chain. And they want to expand by taking over the Tipsy Reindeer. Claire won't give up that easily. She challenges Zach to a customer competition. They will do a 12 Days of Christmas theme and see who can draw the most customers. If she loses, she will consider selling her establishment to him. Otherwise, he must back off. However, will they win at the game of love?<br/><br/>This holiday romance brings Christmas spirit with spirits. The Tipsy Reindeer and Algorithm look like fun places to meet friends, get drunk, and sing Christmas songs. While the Tipsy Reindeer screams Christmas, the Algorithm is for influencers. The writers made their conflict fun for the neighborhood. The script uses the enemies-to-lovers trope to propel the story forward. It's charming and makes the audience want to sing along. This boozy story is a fun change of pace for the channel.<br/><br/>4 out of 5 stars.",
     "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/aroyalstableschristmas.jpeg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/aroyalstableschristmas.jpeg"
+      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/mistletoeandmimosas.jpg",
+      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/mistletoeandmimosas.jpg"
     }
   },
   {
     "option": "5",
-    "mtitle": "The Road Back to Us",
-    "review": "Doctor Claire tells her ex-husband, attorney Daniel, not to park in the driveway because the movers need room. Their daughter, Brionna, switched colleges, and now Claire must ship Brionna's belongings across the country. Daniel wants to know how Claire is doing because they signed their divorce papers earlier that day. Claire's relieved it's over. Then, the movers cancel. Daniel leaves while Claire makes other arrangements. Daniel sits at his desk as his boss, Walter, warns Daniel that he's on thin ice with the company. Daniel has dreamed of leaving for years but needs the job to pay for Brionna's education. Then, Claire calls him. She will rent a moving van and drive Brionna's belongings to school alone. Concerned, Daniel leaves work and offers to drive with Claire. Before she can refuse, Daniel reminds Claire they have one more item to settle in their divorce. They must do it in person. They can add a stop and end their divorce cleanly. Claire agrees. The road takes them down memory lane, reminding them of the good times and bad. Will they find love again?<br/><br/>This romance forces two people on the road to face their problems. Every stop on their trip is meaningful to their relationship. Viewers witness how they fell in love and what tore them apart. While the setup is interesting, the characters are unlikable. This film highlights communication and forgiveness, but the writers didn't make the audience root for this relationship.<br/><br/>3 out of 5 stars.",
+    "mtitle": "In Another Life",
+    "review": "Laura has come to her final decision. When her husband, Carl, returns home from work, she will ask him to divorce. Then she gets a call. Carl was in an accident. Laura rushes to his side and waits for his prognosis. As Laura walks through the hospital, she sees Jack. His wife, Brenda, is terminally ill. His step-sons are angry that Jack let Brenda sign a Do Not Resuscitate order. They think he's trying to get rid of their mother. Laura and Jack meet in the waiting room and discuss the bad coffee. Over the months, they develop a friendship that becomes romantic. Can they have a future with their spouses near death?<br/><br/>This romance thrives on the leads' chemistry. The writers give them in-depth, challenging, witty conversations. They discuss their past, their pain, and their futures. However, these conversations slow down the plot and lead nowhere. The script adds little humor or suspense as they toy with the idea of a future together. It wants to be a tear-jerker. However, you don't care enough about the characters. It stands out because the ending isn't predictable, but it's honest. This storyline is interesting, but it drags.<br/><br/>3 out of 5 stars.",
     "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/theroadbacktous.jpg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/theroadbacktous.jpg"
+      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/inanotherlife.jpg",
+      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/inanotherlife.jpg"
     }
   }
 ];
@@ -58,48 +58,48 @@ module.exports = madeForTV;
 /*
 
 {
-"option":"1",
-"mtitle":"Love On the Vineyard",
-"review":"<br/><br/>* out of 5 stars.",
+"option": "1", 
+"mtitle": "Love on the Christmas List",
+"review": "<br/><br/>* out of 5 stars.",
 "image": {
-  "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/loveonthevineyard.jpg",
-  "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/loveonthevineyard.jpg"
+  "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/loveonthechristmaslist.jpg",
+  "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/loveonthechristmaslist.jpg"
 }
 },
 {
-"option":"2",
-"mtitle":"Our Holiday Playbook",
-"review":"<br/><br/>* out of 5 stars.",
+"option": "2", 
+"mtitle": "Hearts All Aglow",
+"review": "<br/><br/>* out of 5 stars.",
 "image": {
-  "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/ourholidayplaybook.jpeg",
-  "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/ourholidayplaybook.jpeg"
+  "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/heartsallalgow.jpg",
+  "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/heartsallalgow.jpg"
 }
 },
 {
-"option":"3",
-"mtitle":"Christmas en Pointe",
-"review":"<br/><br/>* out of 5 stars.",
+"option": "3", 
+"mtitle": "The Christmas Treehouse",
+"review": "<br/><br/>* out of 5 stars.",
 "image": {
-  "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/christmasenpointe.jpeg",
-  "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/christmasenpointe.jpeg"
+  "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/thechristmastreehouse.jpeg",
+  "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/thechristmastreehouse.jpeg"
 }
 },
 {
-"option":"4",
-"mtitle":"Mistletoe and Mimosas",
-"review":"<br/><br/>* out of 5 stars.",
+"option": "4", 
+"mtitle": "Noelle Nomads",
+"review": "<br/><br/>* out of 5 stars.",
 "image": {
-  "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/mistletoeandmimosas.jpg",
-  "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/mistletoeandmimosas.jpg"
+  "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/noellenomads.jpg",
+  "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/noellenomads.jpg"
 }
 },
 {
-"option":"5",
-"mtitle":"In Another Life",
-"review":"<br/><br/>* out of 5 stars.",
+"option": "5", 
+"mtitle": "Letters from My Christmas Past",
+"review": "<br/><br/>* out of 5 stars.",
 "image": {
-  "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/inanotherlife.jpg",
-  "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/inanotherlife.jpg"
+  "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/lettersfrommychristmaspast.jpg",
+  "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/lettersfrommychristmaspast.jpg"
 }
 }
 

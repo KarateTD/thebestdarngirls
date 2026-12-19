@@ -96,19 +96,6 @@ module.exports = mustBuy;
       "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/tony.jpg"
     }
   }
-    
-  {
-    "option": "4",
-    "mtitle": "Sarah's Oil",
-    "review": "Sarah Rector was free and a descendant of Creek Natives. After the Treaty of 1866, she was in a unique position to acquire 160 acres of land at the age of 11. Sarah walked into the office and signed her name proudly. Her parents, Rose and Joseph, want to sell her land because they can't pay the $30 property tax. However, Sarah has other plans. She convinces her father to ask local oil companies to drill on her land. He relents.<br/><br/>Joseph approaches several oil companies, but most won't let him walk into the front door. He asks Sarah to wait outside while he speaks to Devnan at Pan Oklahoma Petroleum. Sarah walks into Busy Bee Café and asks for water. However, the waitress points to the whites only sign. Then, Bert Smith offers to buy Sarah a lemonade. Sarah thanks Bert before leaving. She storms into Devnan's office and demands a deal. He will rent the land for six months. If he finds oil, he will give Sarah royalties. She agrees.<br/><br/>After three months, Devnan says the well is dry and wants to end their deal. Later that night, someone tries to buy it from Sarah, but she says no. Sarah marches to a day worker area and spots Bert. She asks him to help her drill on the land. Sarah believes Devnan lied when he said it was dry and that the buyer was working for him. Bert surveys the area and discovers that Devnan set up oil drills around Sarah's property. He knows she has oil and barrels of it. They become partners and start drilling. Sarah has a target on her back. Can she keep what's hers?<br/><br/>Sarah is a no-nonsense individual with strong faith and a solid educational background. This film, based on a true story, covers Jim Crow Laws, twisted guardianship, and the murders of indigenous child landowners. It covers the history without the gory details. The writers explain the law in a way that young tweens can understand. The script injects humor to keep the story jovial. This film tackles a sensitive history with a light touch, and it entertains with humor and faith.<br/><br/>4 out of 5 stars.",
-    "asin": {
-      "re": ""
-    },
-    "image": {
-      "smallImageUrl": "https://thebestdarngirls.s3.amazonaws.com/small-image/sarahsoil.jpeg",
-      "largeImageUrl": "https://thebestdarngirls.s3.amazonaws.com/large-image/sarahsoil.jpeg"
-    }
-  }
 
   {
     "option": "1",
